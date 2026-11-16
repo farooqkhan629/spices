@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Your Spices</title>
+  <meta name="description" content="Shop pure, natural spices, masala blends, bundles and mega sale deals from Your Spices.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Your Spices - Home">
+        <img src="assets/images/logo1.png" alt="Your Spices">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="shop.html" class="nav__link is-active">Shop</a></li>
+          <li><a href="bundle.html" class="nav__link">Build a Bundle</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="icon-btn" id="wishBtn" data-act="wish-filter" aria-label="Show wishlist" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="icon-btn__count" id="wishCount">0</span>
+        </button>
+        <a href="#cart" class="icon-btn" data-act="cart-open" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 8H6"/></svg>
+          <span class="icon-btn__count" id="cartCount">0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="shop-hero">
+      <div class="container">
+        <ul class="crumbs" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Shop</li>
+        </ul>
+        <h1 class="shop-hero__title">Our Spice Shop</h1>
+        <p class="shop-hero__text">Single spices, masala blends, value bundles and weekly deals, all in one place.</p>
+      </div>
+    </section>
+
+    <!-- ============ MEGA SALE ============ -->
+    <section class="mega" id="mega" aria-labelledby="megaTitle">
+      <div class="container">
+        <div class="mega__head">
+          <div>
+            <span class="mega__script">Limited Time Offer</span>
+            <h2 class="mega__title" id="megaTitle">Mega Sale</h2>
+            <p class="mega__text">Our biggest savings of the season on premium spices and family bundles. Grab them before the timer runs out.</p>
+          </div>
+
+          <div class="countdown" id="countdown" role="timer" aria-label="Time left in the mega sale">
+            <div class="countdown__box"><span class="countdown__num" id="cdD">00</span><span class="countdown__label">Days</span></div>
+            <div class="countdown__box"><span class="countdown__num" id="cdH">00</span><span class="countdown__label">Hours</span></div>
+            <div class="countdown__box"><span class="countdown__num" id="cdM">00</span><span class="countdown__label">Mins</span></div>
+            <div class="countdown__box"><span class="countdown__num" id="cdS">00</span><span class="countdown__label">Secs</span></div>
+          </div>
+        </div>
+
+        <div class="shop-grid shop-grid--mega" id="megaGrid"></div>
+
+        <div class="mega__foot">
+          <button type="button" class="btn btn--gold" data-act="goto-view" data-view="mega">View All Mega Sale Items</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="section shop" id="shop">
+      <div class="container">
+
+        <div class="section-head">
+          <h2 class="section-head__title">Shop All Products</h2>
+          <p class="section-head__text">Filter, sort and pick what your kitchen needs.</p>
+          <span class="section-head__line"></span>
+        </div>
+
+        <!-- View tabs -->
+        <div class="shop-tabs" id="shopTabs" role="tablist" aria-label="Product types">
+          <button class="shop-tabs__btn is-active" type="button" role="tab" aria-selected="true" data-view="all">All <span class="shop-tabs__count" data-count="all">0</span></button>
+          <button class="shop-tabs__btn" type="button" role="tab" aria-selected="false" data-view="single">Single Spices <span class="shop-tabs__count" data-count="single">0</span></button>
+          <button class="shop-tabs__btn" type="button" role="tab" aria-selected="false" data-view="bundle">Bundles <span class="shop-tabs__count" data-count="bundle">0</span></button>
+          <button class="shop-tabs__btn" type="button" role="tab" aria-selected="false" data-view="deal">Deals <span class="shop-tabs__count" data-count="deal">0</span></button>
+          <button class="shop-tabs__btn" type="button" role="tab" aria-selected="false" data-view="mega">Mega Sale <span class="shop-tabs__count" data-count="mega">0</span></button>
+        </div>
+
+        <div class="shop__layout">
+
+          <!-- Filters -->
+          <aside class="filters" id="filters" aria-label="Product filters">
+            <div class="filters__top">
+              <h3 class="filters__heading">Filters</h3>
+              <button type="button" class="icon-close" data-act="filter-close" aria-label="Close filters">&times;</button>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-group__title" for="fSearch">Search</label>
+              <input type="search" id="fSearch" class="field" placeholder="Search spices..." autocomplete="off">
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-group__title">Category</h4>
+              <ul class="check-list">
+                <li><label class="check"><input type="checkbox" name="cat" value="powder"><span>Ground Powders</span><em data-cat-count="powder">0</em></label></li>
+                <li><label class="check"><input type="checkbox" name="cat" value="whole"><span>Whole Spices</span><em data-cat-count="whole">0</em></label></li>
+                <li><label class="check"><input type="checkbox" name="cat" value="blend"><span>Masala Blends</span><em data-cat-count="blend">0</em></label></li>
+                <li><label class="check"><input type="checkbox" name="cat" value="herb"><span>Herbs &amp; Seeds</span><em data-cat-count="herb">0</em></label></li>
+                <li><label class="check"><input type="checkbox" name="cat" value="bundle"><span>Bundles</span><em data-cat-count="bundle">0</em></label></li>
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group__row">
+                <label class="filter-group__title" for="fPrice">Max Price</label>
+                <output class="price-out" id="fPriceOut" for="fPrice">Rs. 3,500</output>
+              </div>
+              <input type="range" id="fPrice" class="range" min="0" max="3500" step="50" value="3500">
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-group__title">Rating</h4>
+              <ul class="check-list">
+                <li><label class="check"><input type="radio" name="rating" value="0" checked><span>All ratings</span></label></li>
+                <li><label class="check"><input type="radio" name="rating" value="4"><span>4 <b class="star-on">★</b> &amp; up</span></label></li>
+                <li><label class="check"><input type="radio" name="rating" value="4.5"><span>4.5 <b class="star-on">★</b> &amp; up</span></label></li>
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-group__title">Availability</h4>
+              <ul class="check-list">
+                <li><label class="check"><input type="checkbox" id="fSale"><span>15% off or more</span></label></li>
+                <li><label class="check"><input type="checkbox" id="fStock"><span>In stock only</span></label></li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn btn--brown filters__clear" data-act="clear-filters">Clear Filters</button>
+            <button type="button" class="btn btn--gold filters__apply" data-act="filter-close">Show Results</button>
+          </aside>
+
+          <!-- Products -->
+          <div class="shop__main">
+            <div class="shop-toolbar">
+              <button type="button" class="filter-toggle" data-act="filter-open">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
+                Filters
+              </button>
+
+              <p class="shop-toolbar__count" id="resultCount" role="status" aria-live="polite">Loading...</p>
+
+              <div class="shop-toolbar__right">
+                <label class="visually-hidden" for="sortSelect">Sort products</label>
+                <select id="sortSelect" class="field field--select">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+                  <option value="discount">Biggest Discount</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+
+                <div class="layout-toggle" role="group" aria-label="Product layout">
+                  <button type="button" class="layout-toggle__btn is-active" data-act="layout" data-layout="grid" aria-label="Grid view" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                  </button>
+                  <button type="button" class="layout-toggle__btn" data-act="layout" data-layout="list" aria-label="List view" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="chips" id="chips"></div>
+
+            <div class="shop-grid" id="shopGrid"></div>
+
+            <div class="empty" id="emptyState" hidden>
+              <h3 class="empty__title">No products found</h3>
+              <p class="empty__text">Try changing or clearing your filters.</p>
+              <button type="button" class="btn btn--brown" data-act="reset-all">Reset Everything</button>
+            </div>
+
+            <nav class="pagination" id="pagination" aria-label="Product pages"></nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a href="index.html" class="site-footer__logo" aria-label="Your Spices - Home">
+            <img src="assets/images/logo1.png" alt="Your Spices">
+          </a>
+          <p class="site-footer__about">Pure, natural, Halal and flavourful spices, carefully sourced and ground fresh, delivered straight to your kitchen.</p>
+        </div>
+
+        <div class="newsletter">
+          <h3 class="site-footer__title">Newsletter</h3>
+          <p class="newsletter__text">Get new arrivals, recipes and exclusive offers in your inbox.</p>
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" autocomplete="email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter__msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="site-footer__cols">
+        <nav aria-label="Quick links">
+          <h3 class="site-footer__title">Quick Links</h3>
+          <ul class="site-footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="bundle.html">Build a Bundle</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Shop categories">
+          <h3 class="site-footer__title">Shop</h3>
+          <ul class="site-footer__list">
+            <li><a href="shop.html?cat=powder">Ground Powders</a></li>
+            <li><a href="shop.html?cat=whole">Whole Spices</a></li>
+            <li><a href="shop.html?cat=blend">Masala Blends</a></li>
+            <li><a href="shop.html?view=bundle">Bundles &amp; Deals</a></li>
+            <li><a href="shop.html?view=mega">Mega Sale</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="site-footer__title">Contact</h3>
+          <ul class="site-footer__list site-footer__list--info">
+            <li><span class="label">Address</span><span>Karachi, Pakistan</span></li>
+            <li><span class="label">Email</span><a href="mailto:info@yourspices.com">info@yourspices.com</a></li>
+            <li><span class="label">Hours</span><span>Mon - Sat: 9:00 - 18:00</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__title">Follow Us</h3>
+          <p class="site-footer__small">Join our community for recipes and daily spice inspiration.</p>
+          <ul class="social">
+            <li><a href="#" class="social__link" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span id="year">2026</span> Your Spices. All rights reserved.</p>
+        <p class="site-footer__tagline">Pure &middot; Natural &middot; Flavourful</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============ OVERLAY ============ -->
+  <div class="overlay" id="overlay" data-act="close-all"></div>
+
+  <!-- ============ CART DRAWER ============ -->
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer__head">
+      <h2 class="drawer__title">Your Cart <span id="drawerCount">(0)</span></h2>
+      <button type="button" class="icon-close" data-act="close-all" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="drawer__body" id="cartBody"></div>
+
+    <div class="drawer__foot" id="cartFoot" hidden>
+      <div class="ship" id="shipBar"></div>
+
+      <form class="coupon" id="couponForm" novalidate>
+        <label class="visually-hidden" for="couponInput">Coupon code</label>
+        <input type="text" id="couponInput" class="field" placeholder="Coupon code (try SPICE10)" autocomplete="off">
+        <button type="submit" class="btn btn--dark">Apply</button>
+      </form>
+      <p class="coupon__msg" id="couponMsg" role="status" aria-live="polite"></p>
+
+      <dl class="totals" id="cartTotals"></dl>
+
+      <button type="button" class="btn btn--gold btn--block" data-act="checkout">Proceed to Checkout</button>
+      <button type="button" class="drawer__clear" data-act="cart-clear">Clear cart</button>
+    </div>
+  </aside>
+
+  <!-- ============ QUICK VIEW MODAL ============ -->
+  <div class="modal" id="quickView" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-act="close-all"></div>
+    <div class="modal__box">
+      <button type="button" class="icon-close modal__close" data-act="close-all" aria-label="Close quick view">&times;</button>
+      <div class="qv" id="qvBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ TOASTS ============ -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+/* ==========================================================
+   YOUR SPICES - Contact Page Stylesheet
+   (uses variables, header and footer styles from style.css)
+   ========================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+button.btn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ---------- Hero ---------- */
+.ct-hero {
+  padding: 52px 0 48px;
+  text-align: center;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+
+.ct-crumbs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ct-crumbs li + li::before {
+  content: "/";
+  margin-right: 8px;
+  color: #bdbdbd;
+}
+
+.ct-crumbs a:hover {
+  color: var(--brown);
+}
+
+.ct-hero__title {
+  margin-top: 16px;
+  font-family: var(--font-head);
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--green);
+}
+
+.ct-hero__text {
+  max-width: 520px;
+  margin: 12px auto 0;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+/* ---------- Info cards ---------- */
+.ct-info {
+  padding: 48px 0 0;
+}
+
+.ct-info__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.ct-card {
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.ct-card:hover {
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+.ct-card__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--gold);
+}
+
+.ct-card h3 {
+  font-family: var(--font-head);
+  font-size: 24px;
+  color: var(--green);
+}
+
+.ct-card p {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.ct-card a:hover {
+  color: var(--brown);
+}
+
+/* ---------- Main: side text + form ---------- */
+.ct-main__grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.ct-side__eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.ct-side__title {
+  margin-top: 8px;
+  font-family: var(--font-head);
+  font-size: 42px;
+  line-height: 1.15;
+  color: var(--green);
+}
+
+.ct-side__text {
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.ct-side__list {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 28px;
+}
+
+.ct-side__list li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 14px;
+}
+
+.ct-side__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 14px;
+  height: 8px;
+  border-left: 2px solid var(--green);
+  border-bottom: 2px solid var(--green);
+  transform: rotate(-45deg);
+}
+
+.ct-wa {
+  text-align: center;
+}
+
+/* ---------- Form ---------- */
+.ct-formwrap {
+  padding: 36px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.ct-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.ct-field {
+  margin-bottom: 18px;
+}
+
+.ct-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.ct-field label b,
+.ct-check b {
+  color: #c0392b;
+}
+
+.ct-field input,
+.ct-field select,
+.ct-field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: var(--radius);
+  background: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  outline: 0;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.ct-field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.ct-field input:focus,
+.ct-field select:focus,
+.ct-field textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(232, 163, 23, 0.18);
+}
+
+.ct-field.is-invalid input,
+.ct-field.is-invalid select,
+.ct-field.is-invalid textarea {
+  border-color: #c0392b;
+}
+
+.ct-error {
+  min-height: 0;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #c0392b;
+}
+
+.ct-error:empty {
+  display: none;
+}
+
+.ct-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ct-meta .ct-error {
+  flex: 1;
+}
+
+.ct-count {
+  margin-top: 5px;
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ct-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.ct-check input {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: var(--green);
+}
+
+.ct-submit {
+  display: block;
+  width: 100%;
+  margin-top: 22px;
+  text-align: center;
+}
+
+.ct-status {
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: center;
+  color: #c0392b;
+}
+
+.ct-status:empty {
+  display: none;
+}
+
+/* Honeypot (kept off-screen, not display:none, so bots still see it) */
+.ct-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* ---------- Success ---------- */
+.ct-success {
+  padding: 24px 8px;
+  text-align: center;
+  outline: 0;
+}
+
+.ct-success__icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--gold);
+}
+
+.ct-success h3 {
+  font-family: var(--font-head);
+  font-size: 34px;
+  color: var(--green);
+}
+
+.ct-success p {
+  max-width: 400px;
+  margin: 10px auto 24px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- FAQ ---------- */
+.ct-faq {
+  display: grid;
+  gap: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ct-faq__item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.ct-faq__item summary {
+  position: relative;
+  padding: 18px 54px 18px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ct-faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.ct-faq__item summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+.ct-faq__item[open] summary::after {
+  content: "\2212";
+}
+
+.ct-faq__item p {
+  padding: 0 22px 20px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .ct-info__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ct-main__grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ct-hero__title {
+    font-size: 40px;
+  }
+
+  .ct-side__title {
+    font-size: 34px;
+  }
+
+  .ct-formwrap {
+    padding: 24px 20px;
+  }
+
+  .ct-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .ct-hero {
+    padding: 40px 0 36px;
+  }
+
+  .ct-hero__title {
+    font-size: 34px;
+  }
+
+  .ct-info__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ct-wa {
+    display: block;
+  }
+}

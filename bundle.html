@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Your Own Bundle | Your Spices</title>
+  <meta name="description" content="Build your own spice bundle. Choose a fixed box or mix freely, pick your favourite spices and save up to 20%.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bundle.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Your Spices - Home">
+        <img src="assets/images/logo1.png" alt="Your Spices">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="shop.html" class="nav__link">Shop</a></li>
+          <li><a href="bundle.html" class="nav__link is-active">Build a Bundle</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#saved" class="icon-btn" data-act="goto-saved" aria-label="My saved bundles">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          <span class="icon-btn__count" id="bundleCount">0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="bb-hero">
+      <div class="container">
+        <ul class="bb-crumbs" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Create Your Own Bundle</li>
+        </ul>
+        <span class="bb-hero__chip">Save up to 20%</span>
+        <h1 class="bb-hero__title">Create Your Own Bundle</h1>
+        <p class="bb-hero__text">Pick the spices you actually cook with, build your own box and enjoy bigger savings with every jar you add.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="bb-how" aria-label="How it works">
+      <div class="container">
+        <ol class="bb-how__grid">
+          <li><span class="bb-how__num">1</span><div><h3>Choose your style</h3><p>Fill a fixed box or mix freely.</p></div></li>
+          <li><span class="bb-how__num">2</span><div><h3>Pick your spices</h3><p>Add your favourites from our range.</p></div></li>
+          <li><span class="bb-how__num">3</span><div><h3>Save more</h3><p>Bigger bundle, bigger discount.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ BUILDER ============ -->
+    <section class="section bb-builder" id="builder">
+      <div class="container">
+
+        <div class="section-head">
+          <h2 class="section-head__title">Build Your Bundle</h2>
+          <p class="section-head__text">Two ways to create it. Pick the one that suits you.</p>
+          <span class="section-head__line"></span>
+        </div>
+
+        <!-- Mode selector -->
+        <div class="bb-modes" role="radiogroup" aria-label="Bundle style">
+          <button type="button" class="bb-mode is-active" role="radio" aria-checked="true" data-act="mode" data-mode="box">
+            <span class="bb-mode__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+            </span>
+            <span class="bb-mode__text">
+              <strong>Fixed Box</strong>
+              <small>Choose a box size (4, 6, 8 or 10 jars) and fill it. Discount applies when the box is full.</small>
+            </span>
+          </button>
+
+          <button type="button" class="bb-mode" role="radio" aria-checked="false" data-act="mode" data-mode="free">
+            <span class="bb-mode__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="8" cy="18" r="2" fill="currentColor"/></svg>
+            </span>
+            <span class="bb-mode__text">
+              <strong>Free Build</strong>
+              <small>Add as many jars as you like. The more you add, the bigger your discount.</small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Mode options -->
+        <div class="bb-options" id="boxOptions">
+          <span class="bb-options__label">Box size</span>
+          <div class="bb-sizes" id="boxSizes"></div>
+        </div>
+
+        <div class="bb-options" id="freeOptions" hidden>
+          <span class="bb-options__label">Discount levels</span>
+          <div class="bb-tiers" id="freeTiers"></div>
+        </div>
+
+        <div class="bb-layout">
+
+          <!-- Product picker -->
+          <div class="bb-picker">
+            <div class="bb-filters">
+              <div class="bb-cats" id="catTabs" role="tablist" aria-label="Spice categories">
+                <button type="button" class="bb-cat is-active" role="tab" aria-selected="true" data-act="cat" data-cat="all">All</button>
+                <button type="button" class="bb-cat" role="tab" aria-selected="false" data-act="cat" data-cat="powder">Powders</button>
+                <button type="button" class="bb-cat" role="tab" aria-selected="false" data-act="cat" data-cat="whole">Whole Spices</button>
+                <button type="button" class="bb-cat" role="tab" aria-selected="false" data-act="cat" data-cat="blend">Masala Blends</button>
+                <button type="button" class="bb-cat" role="tab" aria-selected="false" data-act="cat" data-cat="herb">Herbs &amp; Seeds</button>
+              </div>
+
+              <div class="bb-search">
+                <label class="visually-hidden" for="bSearch">Search spices</label>
+                <input type="search" id="bSearch" placeholder="Search spices..." autocomplete="off">
+              </div>
+            </div>
+
+            <div class="bb-grid" id="productGrid"></div>
+
+            <div class="bb-empty" id="pickerEmpty" hidden>
+              <p>No spices match your search.</p>
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <aside class="bb-summary" id="summary" aria-label="Your bundle">
+            <div class="bb-summary__head">
+              <h3 class="bb-summary__title">Your Bundle</h3>
+              <span class="bb-summary__count" id="sumCount">0 jars</span>
+              <button type="button" class="bb-close" data-act="summary-close" aria-label="Close bundle summary">&times;</button>
+            </div>
+
+            <div class="bb-summary__body">
+              <div class="bb-slots" id="slots" hidden></div>
+
+              <div class="bb-progress" id="progress" hidden>
+                <div class="bb-progress__track"><div class="bb-progress__fill" id="progressFill"></div></div>
+              </div>
+
+              <p class="bb-hint" id="hint"></p>
+
+              <ul class="bb-items" id="items"></ul>
+
+              <div class="bb-fields">
+                <label class="bb-field">
+                  <span>Bundle name (optional)</span>
+                  <input type="text" id="bName" maxlength="40" placeholder="e.g. My Biryani Box">
+                </label>
+
+                <label class="bb-check">
+                  <input type="checkbox" id="giftBox">
+                  <span>Make it a gift (+<span id="giftFeeText">Rs. 150</span>)</span>
+                </label>
+
+                <label class="bb-field" id="giftNoteWrap" hidden>
+                  <span>Gift message</span>
+                  <textarea id="giftNote" rows="2" maxlength="160" placeholder="Write a short message..."></textarea>
+                </label>
+              </div>
+
+              <dl class="bb-totals" id="totals"></dl>
+            </div>
+
+            <div class="bb-summary__foot">
+              <button type="button" class="btn btn--gold bb-btn" id="addBtn" data-act="add-bundle">Add Bundle to Cart</button>
+              <button type="button" class="bb-link" data-act="clear">Clear bundle</button>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAVED BUNDLES ============ -->
+    <section class="section section--cream bb-saved" id="saved" hidden>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">My Bundles</h2>
+          <p class="section-head__text">Bundles you have created, ready for checkout.</p>
+          <span class="section-head__line"></span>
+        </div>
+
+        <div class="bb-saved__list" id="savedList"></div>
+
+        <div class="bb-saved__foot">
+          <p class="bb-saved__total">Total: <strong id="savedTotal">Rs. 0</strong></p>
+          <div class="bb-saved__buttons">
+            <button type="button" class="btn btn--gold" data-act="checkout">Proceed to Checkout</button>
+            <button type="button" class="bb-link" data-act="saved-clear">Remove all</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a href="index.html" class="site-footer__logo" aria-label="Your Spices - Home">
+            <img src="assets/images/logo1.png" alt="Your Spices">
+          </a>
+          <p class="site-footer__about">Pure, natural, Halal and flavourful spices, carefully sourced and ground fresh, delivered straight to your kitchen.</p>
+        </div>
+
+        <div class="newsletter">
+          <h3 class="site-footer__title">Newsletter</h3>
+          <p class="newsletter__text">Get new arrivals, recipes and exclusive offers in your inbox.</p>
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" autocomplete="email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter__msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="site-footer__cols">
+        <nav aria-label="Quick links">
+          <h3 class="site-footer__title">Quick Links</h3>
+          <ul class="site-footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="bundle.html">Build a Bundle</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Shop categories">
+          <h3 class="site-footer__title">Shop</h3>
+          <ul class="site-footer__list">
+            <li><a href="shop.html?cat=powder">Ground Powders</a></li>
+            <li><a href="shop.html?cat=whole">Whole Spices</a></li>
+            <li><a href="shop.html?cat=blend">Masala Blends</a></li>
+            <li><a href="shop.html?view=bundle">Bundles &amp; Deals</a></li>
+            <li><a href="shop.html?view=mega">Mega Sale</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="site-footer__title">Contact</h3>
+          <ul class="site-footer__list site-footer__list--info">
+            <li><span class="label">Address</span><span>Karachi, Pakistan</span></li>
+            <li><span class="label">Email</span><a href="mailto:info@yourspices.com">info@yourspices.com</a></li>
+            <li><span class="label">Hours</span><span>Mon - Sat: 9:00 - 18:00</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="site-footer__title">Follow Us</h3>
+          <p class="site-footer__small">Join our community for recipes and daily spice inspiration.</p>
+          <ul class="social">
+            <li><a href="#" class="social__link" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a></li>
+            <li><a href="#" class="social__link" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span id="year">2026</span> Your Spices. All rights reserved.</p>
+        <p class="site-footer__tagline">Pure &middot; Natural &middot; Flavourful</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============ MOBILE BUNDLE BAR ============ -->
+  <div class="bb-bar" id="bar">
+    <div class="bb-bar__info">
+      <strong id="barJars">0 jars</strong>
+      <span id="barTotal">Rs. 0</span>
+    </div>
+    <button type="button" class="btn btn--gold" data-act="summary-open">View Bundle</button>
+  </div>
+
+  <div class="bb-overlay" id="overlay" data-act="summary-close"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
