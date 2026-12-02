@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -24,9 +24,9 @@
       <nav class="nav" id="nav" aria-label="Main navigation">
         <ul class="nav__list">
           <li><a href="index.html" class="nav__link is-active">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
           <li><a href="shop.html" class="nav__link">Shop</a></li>
           <li><a href="bundle.html" class="nav__link">Build a Bundle</a></li>
-          <li><a href="about.html" class="nav__link">About</a></li>
           <li><a href="contact.html" class="nav__link">Contact</a></li>
         </ul>
       </nav>
@@ -53,14 +53,17 @@
 
       <div class="container hero__inner">
         <div class="hero__content">
-          <span class="hero__line"></span>
+          <span class="hero__eyebrow">Pure &middot; Natural &middot; Halal</span>
           <h1 class="hero__title">
-            <span class="hero__word">Pure.</span>
-            <span class="hero__word">Natural.</span>
-            <span class="hero__word hero__word--gold">Flavourful.</span>
+            <span class="hero__word">Spices That Bring</span>
+            <span class="hero__word">Your Kitchen</span>
+            <span class="hero__word hero__word--gold">to Life.</span>
           </h1>
-          <p class="hero__text">Fresh ground, Halal spices for every kitchen.</p>
-          <a href="shop.html" class="btn btn--gold hero__btn">Shop Now</a>
+          <p class="hero__text">Hand-picked, freshly ground and packed with care, from our kitchen to yours.</p>
+          <div class="hero__btns">
+            <a href="shop.html" class="btn btn--gold hero__btn">Shop Now</a>
+            <a href="bundle.html" class="btn hero__btn hero__ghost">Build a Bundle</a>
+          </div>
         </div>
       </div>
     </section>
@@ -126,58 +129,6 @@
               <h3 class="feature__title">Free Delivery</h3>
               <p class="feature__text">On orders over Rs. 2,000</p>
             </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ SHOP BY CATEGORY ============ -->
-    <section class="section section--categories" id="categories">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-head__title">Shop by Category</h2>
-          <p class="section-head__text">Find your everyday essentials in a single tap.</p>
-          <span class="section-head__line"></span>
-        </div>
-
-        <!-- Each circle: change the file name in src to use your own picture.
-             Put the picture inside assets/images/ (square, about 600 x 600 px). -->
-        <ul class="cat-row">
-          <li>
-            <a href="shop.html?cat=powder" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/R1.jpg" alt="Red chilli powder" loading="lazy"></span>
-              <span class="cat-item__name">Chilli Powder</span>
-            </a>
-          </li>
-          <li>
-            <a href="shop.html?cat=powder" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/coriander.jpg" alt="Coriander powder" loading="lazy"></span>
-              <span class="cat-item__name">Coriander Powder</span>
-            </a>
-          </li>
-          <li>
-            <a href="shop.html?cat=powder" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/T1.jpg" alt="Turmeric powder" loading="lazy"></span>
-              <span class="cat-item__name">Turmeric Powder</span>
-            </a>
-          </li>
-          <li>
-            <a href="shop.html?cat=blend" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/garamm.png" alt="Garam masala" loading="lazy"></span>
-              <span class="cat-item__name">Garam Masala</span>
-            </a>
-          </li>
-          <li>
-            <a href="shop.html?cat=whole" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/B1.jpg" alt="Whole black pepper" loading="lazy"></span>
-              <span class="cat-item__name">Black Pepper</span>
-            </a>
-          </li>
-          <li>
-            <a href="shop.html?cat=whole" class="cat-item">
-              <span class="cat-item__img"><img src="assets/images/cuminseeds.jpg" alt="Cumin seeds" loading="lazy"></span>
-              <span class="cat-item__name">Cumin Seeds</span>
-            </a>
           </li>
         </ul>
       </div>
@@ -260,20 +211,227 @@
       </div>
     </section>
 
-    <!-- ============ BANNER ============ -->
-    <section class="section section--tight">
+    <!-- ============ OUR STORY (content section) ============ -->
+    <section class="section section--cream hs" id="story">
       <div class="container">
-        <div class="banner">
-          <img src="assets/images/bbaanneerr.jpg" alt="" loading="lazy">
-          <div class="banner__content">
-            <span class="banner__script">Healthy Herbs</span>
-            <h2 class="banner__title">Get 10% off On All Spices &amp; Herbs</h2>
-            <p class="banner__text">Stock up your kitchen with pure, natural spices and enjoy a special discount on every order.</p>
-            <div class="banner__buttons">
-              <a href="shop.html?view=deal" class="btn btn--gold">View More</a>
-              <a href="about.html" class="btn btn--brown">Read More</a>
+        <div class="hs__grid">
+
+          <div class="hs__intro">
+            <span class="hs__eyebrow">Our Story</span>
+            <h2 class="hs__title">From Farm to Your Kitchen</h2>
+            <p class="hs__lead">Every jar of Your Spices begins with one simple idea: the food you cook for your family deserves honest, fragrant ingredients.</p>
+            <p class="hs__text">We choose our spices with care, grind them fresh and pack them to keep their aroma and colour, so the flavour you taste at home is the flavour nature intended.</p>
+            <blockquote class="hs__quote">Good food starts with honest spices.</blockquote>
+            <a href="about.html" class="btn btn--brown">Read Our Story</a>
+          </div>
+
+          <ol class="hs__steps">
+            <li class="hs__step">
+              <span class="hs__num">01</span>
+              <div>
+                <h3>Carefully Sourced</h3>
+                <p>Quality chillies, turmeric, seeds and whole spices are picked from growers we trust.</p>
+              </div>
+            </li>
+            <li class="hs__step">
+              <span class="hs__num">02</span>
+              <div>
+                <h3>Cleaned &amp; Sorted</h3>
+                <p>Each batch is cleaned and sorted, so only good-quality spices move on to the next step.</p>
+              </div>
+            </li>
+            <li class="hs__step">
+              <span class="hs__num">03</span>
+              <div>
+                <h3>Ground Fresh</h3>
+                <p>Traditional grinding methods keep the natural oils, aroma and colour of every spice.</p>
+              </div>
+            </li>
+            <li class="hs__step">
+              <span class="hs__num">04</span>
+              <div>
+                <h3>Packed with Care</h3>
+                <p>Jars are sealed to lock in freshness, then delivered straight to your door.</p>
+              </div>
+            </li>
+          </ol>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEAST (text left, capsule slider right) ============ -->
+    <section class="fe" id="feast">
+      <div class="container fe__grid">
+
+        <div class="fe__text">
+          <span class="tag-pill">Your Spices</span>
+          <p class="fe__kicker">Feast On</p>
+          <h2 class="fe__title">The Richness of Pakistani Flavours</h2>
+          <p class="fe__desc">Our spices are sourced with care, ground fresh and packed to keep every aroma. From everyday daal to festive biryani, bring authentic flavour to your table.</p>
+          <div class="fe__btns">
+            <a href="shop.html" class="btn btn--gold">Explore Now</a>
+            <a href="bundle.html" class="btn btn--ghost">Build a Bundle</a>
+          </div>
+        </div>
+
+        <div class="fe__slider">
+          <div class="fe__track" id="capTrack" tabindex="0" role="region" aria-label="Popular spices">
+
+            <a href="shop.html?q=turmeric" class="cp">
+              <span class="cp__img"><img src="assets/images/T1.jpg" alt="" loading="lazy"></span>
+              <h3 class="cp__title">Turmeric Powder</h3>
+              <p class="cp__sub">Rich &amp; golden</p>
+              <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+            </a>
+
+            <a href="shop.html?q=chilli" class="cp">
+              <span class="cp__img"><img src="assets/images/R1.jpg" alt="" loading="lazy"></span>
+              <h3 class="cp__title">Red Chilli Powder</h3>
+              <p class="cp__sub">Bold &amp; fiery</p>
+              <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+            </a>
+
+            <a href="shop.html?q=Black%20Pepper" class="cp">
+              <span class="cp__img"><img src="assets/images/B1.jpg" alt="" loading="lazy"></span>
+              <h3 class="cp__title">Black Pepper</h3>
+              <p class="cp__sub">Sharp &amp; aromatic</p>
+              <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+            </a>
+
+            <a href="shop.html?q=cumin" class="cp">
+              <span class="cp__img"><img src="assets/images/cuminseeds.jpg" alt="" loading="lazy"></span>
+              <h3 class="cp__title">Cumin Seeds</h3>
+              <p class="cp__sub">Warm &amp; earthy</p>
+              <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+            </a>
+
+            <a href="shop.html?q=coriander" class="cp">
+              <span class="cp__img"><img src="assets/images/coriander.jpg" alt="" loading="lazy"></span>
+              <h3 class="cp__title">Coriander Powder</h3>
+              <p class="cp__sub">Fresh &amp; citrusy</p>
+              <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+            </a>
+
+          </div>
+          <div class="fe__dots" id="capDots"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE STRIP ============ -->
+    <div class="mq" aria-hidden="true">
+      <div class="mq__track">
+        <div class="mq__group"><span>Your Spices</span><span>Pure</span><span>Natural</span><span>Halal</span><span>Freshly Ground</span><span>Your Spices</span><span>Pure</span><span>Natural</span><span>Halal</span><span>Freshly Ground</span></div>
+        <div class="mq__group"><span>Your Spices</span><span>Pure</span><span>Natural</span><span>Halal</span><span>Freshly Ground</span><span>Your Spices</span><span>Pure</span><span>Natural</span><span>Halal</span><span>Freshly Ground</span></div>
+      </div>
+    </div>
+
+    <!-- ============ WHY PEOPLE CHOOSE US ============ -->
+    <section class="section wc" id="choose">
+      <div class="container">
+        <div class="wc__head">
+          <span class="tag-pill tag-pill--dark">Why Us</span>
+          <h2 class="wc__title">Why People Choose Us</h2>
+          <p class="wc__text">Guests choose Your Spices for authentic flavour, honest quality and a kitchen-fresh aroma in every jar.</p>
+        </div>
+
+        <div class="wc__box">
+          <article class="wc__card">
+            <span class="wc__icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+            </span>
+            <h3 class="wc__name">Free Delivery</h3>
+            <p class="wc__desc">Enjoy free delivery on orders over Rs. 2,000, straight to your door.</p>
+          </article>
+
+          <article class="wc__card">
+            <span class="wc__icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 11l3-7"/><path d="M8 21h8"/></svg>
+            </span>
+            <h3 class="wc__name">Freshly Ground</h3>
+            <p class="wc__desc">Ground in small batches to keep the natural oils, aroma and colour.</p>
+          </article>
+
+          <article class="wc__card wc__card--dark">
+            <span class="wc__icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></svg>
+            </span>
+            <h3 class="wc__name">Pure &amp; Natural</h3>
+            <p class="wc__desc">No added colours. Just honest spices, the way nature made them.</p>
+          </article>
+
+          <article class="wc__card">
+            <span class="wc__icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z"/></svg>
+            </span>
+            <h3 class="wc__name">Best Quality</h3>
+            <p class="wc__desc">Carefully sourced and checked, so only good spices reach your kitchen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPICE CATEGORIES (capsule row) ============ -->
+    <section class="section mc" id="categories">
+      <div class="container">
+        <div class="mc__head">
+          <div>
+            <span class="tag-pill">Spice Category</span>
+            <h2 class="mc__title">Our Spice Categories</h2>
+          </div>
+          <div class="mc__side">
+            <p>Find ground powders, whole spices, masala blends and more, all in one place.</p>
+            <div class="mc__btns">
+              <a href="shop.html" class="btn btn--gold">Explore Now</a>
+              <a href="shop.html?view=bundle" class="btn btn--ghost">Bundles &amp; Deals</a>
             </div>
           </div>
+        </div>
+
+        <div class="mc__grid cps--row">
+          <a href="shop.html?cat=powder" class="cp cp--sm is-active">
+            <span class="cp__img"><img src="assets/images/groundspices.jpg" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Ground Powders</h3>
+            <p class="cp__sub">Everyday essentials</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
+
+          <a href="shop.html?cat=whole" class="cp cp--sm">
+            <span class="cp__img"><img src="assets/images/Rustic Spice Bowls with Olive Oil.png" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Whole Spices</h3>
+            <p class="cp__sub">Seeds, sticks &amp; pods</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
+
+          <a href="shop.html?cat=blend" class="cp cp--sm">
+            <span class="cp__img"><img src="assets/images/whole.jpg" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Masala Blends</h3>
+            <p class="cp__sub">Ready-to-cook mixes</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
+
+          <a href="shop.html?cat=herb" class="cp cp--sm">
+            <span class="cp__img"><img src="assets/images/HURBS.jpg" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Herbs &amp; Seeds</h3>
+            <p class="cp__sub">Light &amp; fragrant</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
+
+          <a href="shop.html?view=bundle" class="cp cp--sm">
+            <span class="cp__img"><img src="assets/images/starterbox.jpg" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Bundles &amp; Deals</h3>
+            <p class="cp__sub">Save on sets</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
+
+          <a href="shop.html?view=mega" class="cp cp--sm">
+            <span class="cp__img"><img src="assets/images/familypack.jpg" alt="" loading="lazy"></span>
+            <h3 class="cp__title">Mega Sale</h3>
+            <p class="cp__sub">Limited-time offers</p>
+            <span class="cp__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span>
+          </a>
         </div>
       </div>
     </section>
@@ -342,47 +500,6 @@
             <p class="category__text">A warm, rich blend of whole spices ground to perfection.</p>
             <a href="shop.html?q=garam" class="link">Read More</a>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ POPULAR PRODUCTS ============ -->
-    <section class="section section--cream" id="popular">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-head__title">Popular Products</h2>
-          <p class="section-head__text">Loved by home cooks, ordered again and again.</p>
-          <span class="section-head__line"></span>
-        </div>
-
-        <div class="grid grid--4" id="popularGrid"></div>
-      </div>
-    </section>
-
-    <!-- ============ GALLERY MOSAIC ============ -->
-    <section class="section" id="gallery">
-      <div class="container">
-        <div class="mosaic">
-          <article class="mosaic__item mosaic__item--feature">
-            <img src="assets/images/garammasala.jpg" alt="" loading="lazy">
-            <div class="mosaic__content">
-              <h3 class="mosaic__title">Spicy Garam Masala</h3>
-              <p class="mosaic__text">A signature blend of whole spices, slow-roasted and ground fresh for rich, lasting flavour.</p>
-              <a href="shop.html?q=garam" class="btn btn--brown">Shop Garam Masala</a>
-            </div>
-          </article>
-
-          <figure class="mosaic__item mosaic__item--a">
-            <img src="assets/images/colourfull.jpg" alt="Colourful spices in wooden bowls" loading="lazy">
-          </figure>
-
-          <figure class="mosaic__item mosaic__item--b">
-            <img src="assets/images/mix.jpg" alt="Spices in clay pots" loading="lazy">
-          </figure>
-
-          <figure class="mosaic__item mosaic__item--c">
-            <img src="assets/images/star.jpg" alt="Turmeric, cumin and star anise" loading="lazy">
-          </figure>
         </div>
       </div>
     </section>
@@ -487,6 +604,29 @@
           <button type="button" class="reviews__arrow" id="reviewsNext" aria-label="Next reviews">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
           </button>
+        </div>
+      </div>
+    </section>
+
+        <!-- ============ NEWSLETTER BANNER ============ -->
+    <section class="section nl" id="newsletter" aria-labelledby="nlTitle">
+      <div class="container">
+        <div class="nl__card">
+          <div class="nl__text">
+            <span class="nl__eyebrow">Stay Connected</span>
+            <h2 class="nl__title" id="nlTitle">Fresh Offers &amp; Recipes, Straight to Your Inbox</h2>
+            <p class="nl__lead">Join our spice family and be the first to hear about new arrivals, simple recipes and exclusive offers.</p>
+          </div>
+
+          <div class="nl__form-wrap">
+            <form class="nl__form" id="nlForm" novalidate>
+              <label for="nlEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="nlEmail" placeholder="Enter your email address" autocomplete="email" required>
+              <button type="submit">Subscribe</button>
+            </form>
+            <p class="nl__msg" id="nlMsg" role="status" aria-live="polite"></p>
+            <p class="nl__note">No spam, ever. Unsubscribe whenever you like.</p>
+          </div>
         </div>
       </div>
     </section>
