@@ -12,6 +12,26 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="about.css">
+    <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("fonts-loading");
+      var done = function () { root.classList.remove("fonts-loading"); };
+      if (!document.fonts || !document.fonts.load) { done(); return; }
+      Promise.race([
+        Promise.all([
+          document.fonts.load('700 21px "Cormorant Garamond"'),
+          document.fonts.load('600 21px "Cormorant Garamond"'),
+          document.fonts.load('italic 600 21px "Cormorant Garamond"'),
+          document.fonts.load('400 15px "Montserrat"'),
+          document.fonts.load('500 15px "Montserrat"'),
+          document.fonts.load('600 15px "Montserrat"'),
+          document.fonts.load('700 21px "Playfair Display"')
+        ]),
+        new Promise(function (resolve) { setTimeout(resolve, 2500); })
+      ]).then(done, done);
+    })();
+  </script>
 </head>
 <body>
 
@@ -30,7 +50,7 @@
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="index.html" class="header__logo" aria-label="Your Spices - Home">
-        <img src="assets/images/logo1.png" alt="Your Spices">
+        <img src="assets/images/logo1.png" alt="Your Spices" width="174" height="58">
       </a>
 
       <nav class="nav" id="nav" aria-label="Main navigation">
@@ -537,5 +557,25 @@
   </footer>
 
   <script src="about.js"></script>
+  <script>
+/* Mobile menu - works on its own, even if another script fails */
+(function () {
+  document.addEventListener("click", function (e) {
+    var nav = document.getElementById("nav");
+    var btn = document.getElementById("menuToggle");
+    if (!nav || !btn) return;
+    if (e.target.closest("#menuToggle")) {
+      e.stopImmediatePropagation();
+      var open = nav.classList.toggle("is-open");
+      btn.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    } else if (e.target.closest("#nav a")) {
+      nav.classList.remove("is-open");
+      btn.classList.remove("is-open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  }, true);
+})();
+</script>
 </body>
 </html>

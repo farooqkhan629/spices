@@ -4525,4 +4525,171 @@ button.btn {
   .nl__note {
     padding-left: 4px;
   }
-}  
+}
+
+
+/* ==========================================================================
+   HEADER LOCK - same header on every page, nav exactly centred, no jump
+   (paste at the VERY END of style.css, below the previous block)
+   ========================================================================== */
+
+/* always reserve the scrollbar space, so short and long pages measure the same */
+html {
+  overflow-y: scroll;
+}
+
+.header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__logo {
+  justify-self: start;
+  display: block;
+  line-height: 0;
+}
+
+/* logo ratio is 3:1, so the space is reserved before the image loads */
+.header__logo img {
+  height: 58px;
+  width: auto;
+  aspect-ratio: 3 / 1;
+}
+
+.nav {
+  justify-self: center;
+}
+
+.nav__link {
+  white-space: nowrap;
+}
+
+.header__actions {
+  justify-self: end;
+}
+
+@media (max-width: 768px) {
+  .header__inner {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .header__logo img {
+    height: 46px;
+  }
+}
+
+
+/* ---------- Font loading: hide the page until the fonts are ready ---------- */
+body {
+  transition: opacity 0.25s ease;
+}
+
+html.fonts-loading body {
+  opacity: 0;
+}
+
+
+/* ==========================================================================
+   RESPONSIVE FIXES - small phones (footer) + Build a Bundle page
+   (paste at the VERY END of style.css, below the previous block)
+   ========================================================================== */
+
+/* let grid columns shrink instead of being pushed wider by their content */
+.site-footer__top > *,
+.site-footer__cols > * {
+  min-width: 0;
+}
+
+.newsletter__form input {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .bb-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.bb-picker {
+  min-width: 0;
+}
+
+
+
+/* ==========================================================================
+   MOBILE FIXES - sideways shifting + mobile menu
+   (paste at the VERY END of style.css, below the previous block)
+   ========================================================================== */
+
+/* safety net: page can never scroll/zig-zag sideways */
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* hide the grey scrollbar under tabs (they still scroll by swipe) */
+.tabs,
+.shop-tabs {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tabs::-webkit-scrollbar,
+.shop-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* single-column grids must be allowed to shrink */
+  .spice-map__grid,
+  .spice-map__grid--3,
+  .hs__grid,
+  .fe__grid,
+  .site-footer__top,
+  .site-footer__cols,
+  .promo-grid,
+  .features__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .spice-map__grid > *,
+  .hs__grid > *,
+  .fe__grid > *,
+  .promo-grid > *,
+  .features__grid > * {
+    min-width: 0;
+  }
+
+  /* mobile menu: full width, all 5 links visible */
+  .nav {
+    justify-self: stretch;
+    width: 100%;
+  }
+
+  .nav.is-open {
+    max-height: 520px;
+  }
+
+  .nav__list {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .nav__link {
+    padding: 10px 0;
+    font-size: 20px;
+    width: 100%;
+  }
+}
